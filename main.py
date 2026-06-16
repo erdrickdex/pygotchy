@@ -1,5 +1,5 @@
 """
-PyGotchy - A virtual pet simmulator inspired by the classic Tamagotchi. Made with Python. Runs in the terminal.
+PyGotchy - A virtual pet simulator inspired by the classic Tamagotchi. Made with Python. Runs in the terminal.
 This is my submission for the Code In Place 2026's final project.
 """
 
